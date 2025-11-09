@@ -26,17 +26,17 @@
     padding: 0.75rem;
     border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 6px;
-    background: #343a40;
+    background-color: #343a40 !important;
     color: #fff !important;
     font-size: 1rem;
     transition: all 0.3s ease;
-    caret-color: #fff; /* Makes the cursor white */
+    caret-color: #fff;
 }
 
 .form-control:focus {
     outline: none;
     border-color: #0d6efd;
-    background: #3d444a;
+    background-color: #3d444a !important;
     box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.25);
     color: #fff !important;
 }
@@ -44,10 +44,29 @@
 /* Override autofill styles */
 .form-control:-webkit-autofill,
 .form-control:-webkit-autofill:hover,
-.form-control:-webkit-autofill:focus {
-    -webkit-text-fill-color: #fff;
-    -webkit-box-shadow: 0 0 0px 1000px #343a40 inset;
+.form-control:-webkit-autofill:focus,
+.form-control:-webkit-autofill:active {
+    -webkit-text-fill-color: #fff !important;
+    -webkit-box-shadow: 0 0 0 30px #343a40 inset !important;
+    box-shadow: 0 0 0 30px #343a40 inset !important;
+    background-color: #343a40 !important;
     transition: background-color 5000s ease-in-out 0s;
+}
+
+/* For Firefox */
+.form-control {
+    background-image: none !important;
+}
+
+/* For Edge */
+.form-control {
+    filter: none !important;
+}
+
+/* Ensure select elements also have dark background */
+select.form-control {
+    background-color: #343a40 !important;
+    color: #fff !important;
 }
 
 /* Override placeholder color */
