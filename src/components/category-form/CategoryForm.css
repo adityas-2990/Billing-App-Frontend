@@ -1,0 +1,128 @@
+.category-form {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.form-title {
+    color: #fff;
+    margin-bottom: 2rem;
+    text-align: center;
+    font-size: 1.8rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #fff;
+    font-size: 1rem;
+}
+
+.form-control {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    background: #343a40;
+    color: #fff !important;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    caret-color: #fff; /* Makes the cursor white */
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #0d6efd;
+    background: #3d444a;
+    box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.25);
+    color: #fff !important;
+}
+
+/* Override autofill styles */
+.form-control:-webkit-autofill,
+.form-control:-webkit-autofill:hover,
+.form-control:-webkit-autofill:focus {
+    -webkit-text-fill-color: #fff;
+    -webkit-box-shadow: 0 0 0px 1000px #343a40 inset;
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Override placeholder color */
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.color-picker-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.color-picker {
+    width: 100px !important;
+    height: 40px;
+    padding: 0;
+    border: none;
+    cursor: pointer;
+}
+
+.color-value {
+    color: #fff;
+    font-family: monospace;
+}
+
+input[type="file"] {
+    padding: 0.5rem;
+}
+
+input[type="file"]::file-selector-button {
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    border: none;
+    background: #0d6efd;
+    color: white;
+    cursor: pointer;
+    margin-right: 1rem;
+    transition: background 0.3s ease;
+}
+
+input[type="file"]::file-selector-button:hover {
+    background: #0b5ed7;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 1rem;
+    border: none;
+    border-radius: 6px;
+    background: #0d6efd;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+}
+
+.submit-btn:hover {
+    background: #0b5ed7;
+    transform: translateY(-1px);
+}
+
+.submit-btn:disabled {
+    background: #666;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.error-message {
+    background-color: rgba(255, 0, 0, 0.1);
+    color: #ff4444;
+    padding: 0.75rem;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+    border: 1px solid rgba(255, 0, 0, 0.2);
+}
